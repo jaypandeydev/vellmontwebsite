@@ -12,11 +12,11 @@ const offices = [
   {
     company: 'VELLMONT IT SERVICES L.L.C',
     lines: [
-      'No. 3001-586, Artco Marlin Investment LLC',
-      'Al Muraqqabat, Deira',
+      'Office 2203-154, 22nd Floor, The Court Tower',
+      'Al Mustaqbal Street, Business Bay',
       'Dubai, UAE',
     ],
-    mapUrl: 'https://maps.app.goo.gl/fUaPtF2UWsYZ3KWUA',
+    mapUrl: 'https://www.google.com/maps/search/?api=1&query=The+Court+Tower,+Al+Mustaqbal+Street,+Business+Bay,+Dubai',
     locationLabel: 'Dubai',
   },
   {

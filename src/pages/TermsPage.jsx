@@ -5,7 +5,7 @@ import Footer from '@/components/redesign/Footer';
 import Seo from '@/components/redesign/Seo';
 import { typography } from '@/components/redesign/tokens';
 
-const LAST_UPDATED = 'November 2026';
+const LAST_UPDATED = 'December 2026';
 
 function SectionLabel({ left, right }) {
   return (
@@ -171,7 +171,7 @@ const TermsPage = () => {
             <a href="mailto:support@vellmontservices.com" className={linkClass}>support@vellmontservices.com</a>
           </li>
           <li>India office: WeWork Rajapushpa Summit, Financial District, Hyderabad, Telangana 500032</li>
-          <li>UAE office: No. 3001-586, Artco Marlin Investment LLC, Al Muraqqabat, Deira, Dubai</li>
+          <li>UAE office: Office 2203-154, 22nd Floor, The Court Tower, Al Mustaqbal Street, Business Bay, Dubai</li>
         </ul>
       </Section>
 
